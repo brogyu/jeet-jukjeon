@@ -431,6 +431,23 @@
 .fee-policy-list li {
   margin-bottom: 3px;
 }
+
+/* AI 정밀 진단 소개 영상 스타일 */
+.ai-video-wrap {
+  width: 100%;
+  margin: 14px 0 18px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(96, 165, 250, 0.28);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
+  background: #0b1626;
+}
+.ai-report-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
   </style>
  </head>
  <body>
@@ -573,7 +590,11 @@
       <div class="report-top">
        <span class="report-label">AI 분석 리포트</span><i data-lucide="file-text" aria-hidden="true"></i>
       </div>
-      <img src="report.jpg" style="max-width:100%; height:auto; display:block; margin:14px auto 0; border-radius:6px;" alt="풀이 과정과 학습 데이터를 바탕으로 한 종합 분석" width="1000" height="993">
+      <div class="ai-video-wrap">
+  <video class="ai-report-video" autoplay loop muted playsinline preload="metadata">
+    <source src="ai_report.mp4" type="video/mp4">
+  </video>
+</div>
      </div>
 <button type="button" class="campus-web-btn" id="open-report-modal" style="width:100%; margin-top:14px; background:rgba(255,255,255,.08); border-color:rgba(255,255,255,.28); color:#fff;" data-reveal>
       <span>실제 AI 분석 리포트 예시 보기</span>
