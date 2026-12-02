@@ -24,7 +24,7 @@
     .brand{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--navy)}
     .logo-img{display:block;height:14px;width:auto}
     .brand-sub{font-size:12px;font-weight:700;letter-spacing:-.2px;padding-left:8px;border-left:1px solid #dfe3e8;line-height:1.2}
-.top-link{font-size:14px;color:var(--navy);font-weight:800;text-decoration:none;display:flex;align-items:center;gap:4px}
+    .top-link{font-size:14px;color:var(--navy);font-weight:800;text-decoration:none;display:flex;align-items:center;gap:4px}
     .top-link svg{width:15px;height:15px}
     .scroll-progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--red);transform-origin:left;transform:scaleX(0)}
 
@@ -68,7 +68,7 @@
     .hero h1.is-in .hl,.no-motion .hero h1 .hl{background-size:100% 12px}
 
     /* 단계 경로 카드 */
-    .path{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 36px;padding:18px 14px 16px;background:#fff;border:1px solid #e9ecf0;border-radius:12px;box-shadow:0 10px 28px #142b470f}
+    .path{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 36px;padding:18px 10px 16px;background:#fff;border:1px solid #e9ecf0;border-radius:12px;box-shadow:0 10px 28px #142b470f}
     .path-line{position:absolute;left:calc(16.66% + 7px);right:calc(16.66% + 7px);top:33px;height:2px;background:#eceff3;overflow:hidden}
     .path-line::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--red),#d9545d);transform:scaleX(0);transform-origin:left;transition:transform 1.3s .5s var(--ease)}
     .path.is-in .path-line::after,.no-motion .path-line::after{transform:scaleX(1)}
@@ -77,6 +77,7 @@
     .step:hover .step-num{background:var(--red);color:#fff;transform:translateY(-2px)}
     .step-level{font-size:10px;font-weight:800;color:#8a96a3;letter-spacing:.04em}
     .step-name{font-size:13px;font-weight:800;letter-spacing:-.3px}
+    .step-biz{font-size:10px;font-weight:600;color:#647081;letter-spacing:-.4px;line-height:1.25;margin-top:2px}
 
     .button-row{display:grid;grid-template-columns:1fr 1fr;gap:9px}
     .btn{position:relative;overflow:hidden;border-radius:7px;min-height:54px;padding:13px 12px;border:1px solid var(--red);font-size:14px;font-weight:800;display:inline-flex;justify-content:center;align-items:center;gap:6px;text-decoration:none;transition:background .2s,transform .2s,box-shadow .2s}
@@ -88,7 +89,7 @@
     .btn-outline{background:#fff;color:var(--red)}
     .btn-outline:hover{background:#fff5f5}
     .btn svg{width:16px;height:16px}
-    .hero-note{font-size:11px;color:#82909b;margin:14px 0 0;padding-left:7px} /* 버튼 모서리 라운드(7px) 끝에 맞춤 */
+    .hero-note{font-size:11px;color:#82909b;margin:14px 0 0;padding-left:7px}
     .scroll-cue{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:34px;font:800 9px Arial,sans-serif;letter-spacing:.2em;color:#a3adb8;text-decoration:none}
     .scroll-cue i{display:block;width:1px;height:30px;background:#d6dbe1;position:relative;overflow:hidden}
     .scroll-cue i::after{content:"";position:absolute;left:0;top:-30px;width:1px;height:30px;background:var(--red);animation:cue 1.8s infinite}
@@ -101,13 +102,15 @@
     .js .section-rule{transform:scaleX(0);transition:transform 1s .2s var(--ease)}
     .js .section-head.is-in .section-rule{transform:scaleX(1)}
     .level{border-top:1px solid #edf0f2}
-    .level-tag{display:inline-block;padding:7px 11px;border-radius:4px;background:#fbeef0;color:var(--red);font-size:11px;font-weight:800;margin-bottom:18px}
+    .level-tag{display:inline-block;padding:7px 11px;border-radius:4px;background:#fbeef0;color:var(--red);font-size:11px;font-weight:800;margin-bottom:18px;letter-spacing:-.2px}
     .middle .level-tag{background:#edf2f8;color:#24527d}
     .high .level-tag{background:#e9eef4;color:var(--navy)}
     .feature-list{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:25px}
     .feature-list span{background:var(--soft);border:1px solid #edf0f2;border-radius:5px;text-align:center;padding:13px 4px;font-size:13px;font-weight:700;color:#425369}
     figure{margin:0}
     .photo{width:100%;height:auto;display:block;border-radius:8px}
+    .ai-credit{font-size:11px;color:#82909b;margin:8px 0 0;text-align:right;letter-spacing:-.2px}
+    .ai-credit--dark{color:#9eb0c2;margin-top:10px}
     .campus-web-btn{display:flex;align-items:center;justify-content:space-between;margin-top:16px;padding:15px 18px;border:1px solid #d5dce3;border-radius:7px;background:#fff;color:var(--navy);font-size:13px;font-weight:800;text-decoration:none;transition:border-color .2s,background .2s,color .2s}
     .campus-web-btn:hover{border-color:var(--red);background:#fff9f9;color:var(--red)}
     .campus-web-btn span{display:inline-flex;align-items:center;gap:6px}
@@ -153,7 +156,7 @@
       .admission-separator{display:none}
       .admission-booking{display:block}
     }
-    @media(max-width:360px){section{padding-left:21px;padding-right:21px}h2{font-size:24px}.step-name{font-size:12px}.graph{width:120px;height:92px;right:4px}}
+    @media(max-width:360px){section{padding-left:21px;padding-right:21px}h2{font-size:24px}.step-name{font-size:12px}.step-biz{font-size:9.5px}.graph{width:120px;height:92px;right:4px}}
     @media(prefers-reduced-motion:reduce){
       *,*::before,*::after{animation:none!important;transition:none!important}
       .js [data-reveal]{opacity:1!important;transform:none!important}
@@ -161,7 +164,7 @@
       .graph .curve{stroke-dashoffset:0}.graph .pt{opacity:1}
     }
 
-/* Netlify 배지 완전 숨김 (무료 플랜용) */
+    /* Netlify 배지 완전 숨김 (무료 플랜용) */
     body ~ *, [id*="netlify"], [class*="netlify"], iframe[src*="netlify"], a[href*="netlify.com"] {
       display: none !important;
       opacity: 0 !important;
@@ -180,7 +183,7 @@
     .modal-close{background:#f1f3f5;border:none;border-radius:6px;padding:6px 11px;font-size:12px;font-weight:800;color:var(--ink)}
     .modal-body{display:flex;flex-direction:column;gap:0;background:#f8fafc}
     .modal-body img{width:100%;height:auto;display:block}
-.modal-foot{background:#fff;padding:14px 18px;border-top:1px solid var(--line);display:flex;justify-content:flex-end}
+    .modal-foot{background:#fff;padding:14px 18px;border-top:1px solid var(--line);display:flex;justify-content:flex-end}
 
     /* 셔틀버스 운행 안내 섹션 */
     .shuttle{background:#f8fafc;border-top:1px solid #edf0f2;border-bottom:1px solid #edf0f2}
@@ -189,265 +192,266 @@
     .shuttle-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
     .shuttle-card{grid-column:1 / -1;background:#fff;border:1px solid #e5e9ed;border-radius:6px;padding:14px 12px;font-size:13.5px;font-weight:800;color:var(--navy);text-align:center;white-space:nowrap}
     .shuttle-note{font-size:12px;color:#8b98a5;line-height:1.6;margin:26px 0 0}
-/* 중등자사센터 모집 홍보 박스 (밝은 카드 배경용) */
-.recruit-banner {
-  margin: 14px 0 16px;
-  padding: 14px 16px;
-  background: #f4f7fb;
-  border: 1px solid #d5e2f2;
-  border-radius: 12px;
-  text-align: left;
-}
-.recruit-badge {
-  display: inline-block;
-  padding: 3px 9px;
-  margin-bottom: 7px;
-  font-size: 11px;
-  font-weight: 700;
-  color: #1d4ed8;
-  background: #dbeafe;
-  border-radius: 6px;
-}
-.recruit-title {
-  margin: 0 0 8px;
-  font-size: 16px;
-  font-weight: 800;
-  color: #0f172a;
-  line-height: 1.35;
-}
-.recruit-sub {
-  font-size: 13px;
-  font-weight: 600;
-  color: #475569;
-}
-.recruit-info {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding-top: 8px;
-  border-top: 1px solid #e2e8f0;
-  font-size: 13.5px;
-}
-.recruit-label {
-  padding: 2px 7px;
-  font-size: 12px;
-  font-weight: 700;
-  color: #b45309;
-  background: #fef3c7;
-  border-radius: 5px;
-}
-.recruit-date {
-  font-weight: 800;
-  color: #1e293b;
-  letter-spacing: -0.2px;
-}
 
-/* 하단 푸터 사업자 및 학원법 필수 표기 */
-.campus-footer {
-  margin-top: 28px;
-  padding: 22px 18px 32px;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  font-size: 12px;
-  line-height: 1.65;
-  color: #94a3b8;
-  text-align: left;
-}
-.footer-brand {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 12px;
-  font-size: 13.5px;
-  font-weight: 700;
-  color: #cbd5e1; /* 밝은 배경 푸터라면 #334155 로 변경 */
-}
-.footer-text-logo {
-  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 19px;
-  font-weight: 900;
-  letter-spacing: -0.5px;
-  color: #ffffff; /* 밝은 배경 푸터라면 #0f172a 로 변경 */
-}
-}
-.footer-main-biz {
-  padding: 12px 14px;
-  margin-bottom: 12px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.09);
-  border-radius: 10px;
-}
-.biz-title {
-  margin: 0 0 4px;
-  font-size: 13px;
-  font-weight: 700;
-  color: #f8fafc;
-}
-.biz-tag {
-  display: inline-block;
-  margin-left: 6px;
-  padding: 1px 6px;
-  font-size: 10.5px;
-  font-weight: 600;
-  color: #93c5fd;
-  background: rgba(59, 130, 246, 0.18);
-  border-radius: 4px;
-  vertical-align: middle;
-}
-.biz-line {
-  margin: 2px 0;
-  color: #cbd5e1;
-  word-break: keep-all;
-}
-.footer-sub-biz {
-  padding: 0 4px;
-}
-.biz-sub-item {
-  margin: 0 0 8px;
-  color: #94a3b8;
-  word-break: keep-all;
-}
-.biz-sub-item strong {
-  color: #cbd5e1;
-  font-weight: 600;
-}
-.footer-copy {
-  margin: 14px 0 0;
-  font-size: 11px;
-  color: #64748b;
-  text-align: center;
-}
-/* 학원별 교습비 요약 안내 스타일 */
-.fee-section {
-  margin: 24px 0 18px;
-}
-.fee-accordion {
-  background: #ffffff;
-  border: 1px solid #cbd5e1;
-  border-radius: 14px;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
-  overflow: hidden;
-  text-align: left;
-}
-.fee-header {
-  list-style: none;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 16px 18px;
-  background: #f8fafc;
-  cursor: pointer;
-  user-select: none;
-}
-.fee-header::-webkit-details-marker {
-  display: none;
-}
-.fee-badge {
-  display: inline-block;
-  padding: 3px 8px;
-  margin-bottom: 6px;
-  font-size: 11px;
-  font-weight: 700;
-  color: #1d4ed8;
-  background: #dbeafe;
-  border-radius: 5px;
-}
-.fee-title {
-  margin: 0 0 4px;
-  font-size: 15.5px;
-  font-weight: 800;
-  color: #0f172a;
-}
-.fee-date {
-  margin: 0;
-  font-size: 12px;
-  color: #475569;
-}
-.fee-arrow {
-  font-size: 12px;
-  color: #334155;
-  transition: transform 0.2s ease;
-}
-.fee-accordion[open] .fee-arrow {
-  transform: rotate(180deg);
-}
-.fee-body {
-  padding: 14px 16px 18px;
-  background: #ffffff;
-  border-top: 1px solid #e2e8f0;
-}
-.fee-summary-notice {
-  padding: 8px 12px;
-  margin-bottom: 14px;
-  font-size: 13px;
-  font-weight: 700;
-  color: #1e3a8a;
-  background: #eff6ff;
-  border-radius: 8px;
-  text-align: center;
-}
-.fee-region-box {
-  margin-bottom: 14px;
-  padding: 12px 14px;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
-  border-radius: 10px;
-}
-.fee-region-title {
-  margin-bottom: 8px;
-  font-size: 14px;
-  font-weight: 800;
-  color: #0f172a;
-}
-.fee-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.fee-list li {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 6px 0;
-  border-bottom: 1px dashed #e2e8f0;
-  font-size: 13px;
-  color: #334155;
-}
-.fee-list li:last-child {
-  border-bottom: none;
-  padding-bottom: 0;
-}
-.fee-list strong {
-  font-weight: 800;
-  color: #0f172a;
-}
-.fee-policy-list {
-  margin: 12px 0 0;
-  padding-left: 16px;
-  font-size: 12px;
-  line-height: 1.65;
-  color: #475569;
-  word-break: keep-all;
-}
-.fee-policy-list li {
-  margin-bottom: 3px;
-}
+    /* 중등자사센터 모집 홍보 박스 */
+    .recruit-banner {
+      margin: 14px 0 16px;
+      padding: 14px 16px;
+      background: #f4f7fb;
+      border: 1px solid #d5e2f2;
+      border-radius: 12px;
+      text-align: left;
+    }
+    .recruit-badge {
+      display: inline-block;
+      padding: 3px 9px;
+      margin-bottom: 7px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #1d4ed8;
+      background: #dbeafe;
+      border-radius: 6px;
+    }
+    .recruit-title {
+      margin: 0 0 8px;
+      font-size: 16px;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.35;
+    }
+    .recruit-sub {
+      font-size: 13px;
+      font-weight: 600;
+      color: #475569;
+    }
+    .recruit-info {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid #e2e8f0;
+      font-size: 13.5px;
+    }
+    .recruit-label {
+      padding: 2px 7px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #b45309;
+      background: #fef3c7;
+      border-radius: 5px;
+    }
+    .recruit-date {
+      font-weight: 800;
+      color: #1e293b;
+      letter-spacing: -0.2px;
+    }
 
-/* AI 정밀 진단 소개 영상 스타일 */
-.ai-video-wrap {
-  width: 100%;
-  margin: 14px 0 18px;
-  border-radius: 14px;
-  overflow: hidden;
-  border: 1px solid rgba(96, 165, 250, 0.28);
-  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
-  background: #0b1626;
-}
-.ai-report-video {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: cover;
-}
+    /* 하단 푸터 사업자 및 학원법 필수 표기 */
+    .campus-footer {
+      margin-top: 28px;
+      padding: 22px 18px 32px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 12px;
+      line-height: 1.65;
+      color: #94a3b8;
+      text-align: left;
+    }
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #cbd5e1;
+    }
+    .footer-text-logo {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 19px;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      color: #ffffff;
+    }
+    .footer-main-biz {
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 10px;
+    }
+    .biz-title {
+      margin: 0 0 4px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+    .biz-tag {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 6px;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #93c5fd;
+      background: rgba(59, 130, 246, 0.18);
+      border-radius: 4px;
+      vertical-align: middle;
+    }
+    .biz-line {
+      margin: 2px 0;
+      color: #cbd5e1;
+      word-break: keep-all;
+    }
+    .footer-sub-biz {
+      padding: 0 4px;
+    }
+    .biz-sub-item {
+      margin: 0 0 8px;
+      color: #94a3b8;
+      word-break: keep-all;
+    }
+    .biz-sub-item strong {
+      color: #cbd5e1;
+      font-weight: 600;
+    }
+    .footer-copy {
+      margin: 14px 0 0;
+      font-size: 11px;
+      color: #64748b;
+      text-align: center;
+    }
+
+    /* 학원별 교습비 요약 안내 스타일 */
+    .fee-section {
+      margin: 24px 0 18px;
+    }
+    .fee-accordion {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 14px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+      overflow: hidden;
+      text-align: left;
+    }
+    .fee-header {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 18px;
+      background: #f8fafc;
+      cursor: pointer;
+      user-select: none;
+    }
+    .fee-header::-webkit-details-marker {
+      display: none;
+    }
+    .fee-badge {
+      display: inline-block;
+      padding: 3px 8px;
+      margin-bottom: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #1d4ed8;
+      background: #dbeafe;
+      border-radius: 5px;
+    }
+    .fee-title {
+      margin: 0 0 4px;
+      font-size: 15.5px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+    .fee-date {
+      margin: 0;
+      font-size: 12px;
+      color: #475569;
+    }
+    .fee-arrow {
+      font-size: 12px;
+      color: #334155;
+      transition: transform 0.2s ease;
+    }
+    .fee-accordion[open] .fee-arrow {
+      transform: rotate(180deg);
+    }
+    .fee-body {
+      padding: 14px 16px 18px;
+      background: #ffffff;
+      border-top: 1px solid #e2e8f0;
+    }
+    .fee-summary-notice {
+      padding: 8px 12px;
+      margin-bottom: 14px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #1e3a8a;
+      background: #eff6ff;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .fee-region-box {
+      margin-bottom: 14px;
+      padding: 12px 14px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+    }
+    .fee-region-title {
+      margin-bottom: 8px;
+      font-size: 14px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+    .fee-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .fee-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 0;
+      border-bottom: 1px dashed #e2e8f0;
+      font-size: 13px;
+      color: #334155;
+    }
+    .fee-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .fee-list strong {
+      font-weight: 800;
+      color: #0f172a;
+    }
+    .fee-policy-list {
+      margin: 12px 0 0;
+      padding-left: 16px;
+      font-size: 12px;
+      line-height: 1.65;
+      color: #475569;
+      word-break: keep-all;
+    }
+    .fee-policy-list li {
+      margin-bottom: 3px;
+    }
+
+    /* AI 정밀 진단 소개 영상 스타일 */
+    .ai-video-wrap {
+      width: 100%;
+      margin: 14px 0 0;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(96, 165, 250, 0.28);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
+      background: #0b1626;
+    }
+    .ai-report-video {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
   </style>
  </head>
  <body>
@@ -483,11 +487,27 @@
       <span class="hl">무엇이 다를까요?</span></h1>
      <p class="lead" data-reveal>초등부터 고등까지, 단계에 맞춘 지트 죽전캠퍼스의 교육 시스템</p>
 
+     <!-- 수정 1: 각 과정 아래 정식 사업자명 표기 -->
      <nav class="path" aria-label="단계별 교육 과정" data-reveal>
       <span class="path-line" aria-hidden="true"></span>
-      <a class="step" href="#elementary"><span class="step-num">01</span><span class="step-level">초등</span><span class="step-name">악어수학</span></a>
-      <a class="step" href="#middle"><span class="step-num">02</span><span class="step-level">중등</span><span class="step-name">중등자사센터</span></a>
-      <a class="step" href="#high"><span class="step-num">03</span><span class="step-level">고등</span><span class="step-name">지트 고등관</span></a>
+      <a class="step" href="#elementary">
+       <span class="step-num">01</span>
+       <span class="step-level">초등</span>
+       <span class="step-name">악어수학</span>
+       <span class="step-biz">지트에듀케이션<br>죽전학원</span>
+      </a>
+      <a class="step" href="#middle">
+       <span class="step-num">02</span>
+       <span class="step-level">중등</span>
+       <span class="step-name">중등자사센터</span>
+       <span class="step-biz">지트에듀케이션<br>보정학원</span>
+      </a>
+      <a class="step" href="#high">
+       <span class="step-num">03</span>
+       <span class="step-level">고등</span>
+       <span class="step-name">지트 고등관</span>
+       <span class="step-biz">지트에듀케이션<br>클라비스학원</span>
+      </a>
      </nav>
 
      <div class="button-row" data-reveal>
@@ -502,7 +522,8 @@
      <div class="section-head" data-reveal>
       <span class="section-number">01 / ELEMENTARY</span><span class="section-rule"></span>
      </div>
-     <span class="level-tag" data-reveal>초등 · 악어수학</span>
+     <!-- 수정 3: 정식 사업자명(브랜드명) 형식 통일 -->
+     <span class="level-tag" data-reveal>초등 · 지트에듀케이션 죽전학원(악어수학)</span>
      <h2 id="elementary-title" data-reveal>기초부터 심화까지,
       <br>
       생각하는 수학</h2>
@@ -514,12 +535,14 @@
      </div>
      <figure data-reveal="photo">
       <img id="elementary-photo" class="photo" src="jeet1.jpg" alt="악어 수학 학습 모습" width="1040" height="694">
+      <!-- 수정 5: 초등부 사진 아래 AI 활용물 표기 -->
+      <figcaption class="ai-credit">* 본 이미지는 AI를 활용하여 제작되었습니다.</figcaption>
      </figure>
      <a class="campus-web-btn" href="https://jeet.kr/speciality/crocodile" target="_blank" rel="noopener noreferrer" data-reveal>
       <span>악어수학 더 살펴보기</span>
       <i data-lucide="arrow-up-right"></i>
      </a>
-<button type="button" class="campus-web-btn" id="open-camp-modal" style="width:100%; margin-top:9px; border-color:var(--red); color:var(--red); background:#fff9f9;" data-reveal>
+     <button type="button" class="campus-web-btn" id="open-camp-modal" style="width:100%; margin-top:9px; border-color:var(--red); color:var(--red); background:#fff9f9;" data-reveal>
       <span>재원생을 위한 겨울방학 무료 특강</span>
       <i data-lucide="images"></i>
      </button>
@@ -529,7 +552,8 @@
      <div class="section-head" data-reveal>
       <span class="section-number">02 / MIDDLE SCHOOL</span><span class="section-rule"></span>
      </div>
-     <span class="level-tag" data-reveal>중등 · 중등자사센터</span>
+     <!-- 수정 3: 정식 사업자명(브랜드명) 형식 통일 -->
+     <span class="level-tag" data-reveal>중등 · 지트에듀케이션 보정학원(중등자사센터)</span>
      <h2 id="middle-title" data-reveal>중학교 수학,
       <br>
       내신과 실력을 함께 준비합니다</h2>
@@ -541,15 +565,14 @@
      </div>
      <figure data-reveal="photo">
       <img id="middle-photo" class="photo" src="jeet2.jpg" alt="중등 수학 수업 모습" width="1040" height="693">
-<!-- 중등자사센터 사진 아래 신규 모집 안내 박스 -->
-<div class="recruit-banner">
-  <div class="recruit-badge">신규 모집 안내</div>
-  <p class="recruit-title"> 중2 · 중3 신규 모집 <span class="recruit-sub">(현 중1 · 중2 대상)</span></p>
-  <div class="recruit-info">
-    <span class="recruit-label">모집기간</span>
-    <span class="recruit-date">12/5(토) ~ 12/19(토)</span>
-  </div>
-</div>
+      <div class="recruit-banner">
+       <div class="recruit-badge">신규 모집 안내</div>
+       <p class="recruit-title"> 중2 · 중3 신규 모집 <span class="recruit-sub">(현 중1 · 중2 대상)</span></p>
+       <div class="recruit-info">
+        <span class="recruit-label">모집기간</span>
+        <span class="recruit-date">12/5(토) ~ 12/19(토)</span>
+       </div>
+      </div>
      </figure>
      <a class="campus-web-btn" href="https://jeet.kr/speciality/middle-math" target="_blank" rel="noopener noreferrer" data-reveal>
       <span>중등자사센터 더 살펴보기</span>
@@ -561,7 +584,8 @@
      <div class="section-head" data-reveal>
       <span class="section-number">03 / HIGH SCHOOL</span><span class="section-rule"></span>
      </div>
-     <span class="level-tag" data-reveal>고등 · 지트 고등관</span>
+     <!-- 수정 3: 정식 사업자명(브랜드명) 형식 통일 -->
+     <span class="level-tag" data-reveal>고등 · 지트에듀케이션 클라비스학원(지트 고등관)</span>
      <h2 id="high-title" data-reveal>고등 수학,
       <br>
       학교와 수준에 맞춘 전략이 필요합니다</h2>
@@ -590,20 +614,21 @@
       <div class="report-top">
        <span class="report-label">AI 분석 리포트</span><i data-lucide="file-text" aria-hidden="true"></i>
       </div>
-      <div class="ai-video-wrap">
-  <video class="ai-report-video" autoplay loop muted playsinline preload="metadata">
-    <source src="ai_report.mp4" type="video/mp4">
-  </video>
-</div>
+<div class="ai-video-wrap">
+       <img class="ai-report-video" src="ai_report.png" alt="지트 입학고사 AI 정밀진단 리포트">
+      </div>
      </div>
-<button type="button" class="campus-web-btn" id="open-report-modal" style="width:100%; margin-top:14px; background:rgba(255,255,255,.08); border-color:rgba(255,255,255,.28); color:#fff;" data-reveal>
+     <!-- 수정 5: AI 분석리포트 이미지 아래 AI 활용물 표기 -->
+     <p class="ai-credit ai-credit--dark" data-reveal>* 본 이미지는 AI를 활용하여 제작되었습니다.</p>
+
+     <button type="button" class="campus-web-btn" id="open-report-modal" style="width:100%; margin-top:14px; background:rgba(255,255,255,.08); border-color:rgba(255,255,255,.28); color:#fff;" data-reveal>
       <span>실제 AI 분석 리포트 예시 보기</span>
       <i data-lucide="file-search"></i>
      </button>
      <p class="ai-note" data-reveal>분석 결과를 학부모님께 제공하여 자녀의 학습 상태를 이해하실 수 있도록 돕습니다. </p>
     </section>
 
-<section id="shuttle" class="shuttle" aria-labelledby="shuttle-title">
+    <section id="shuttle" class="shuttle" aria-labelledby="shuttle-title">
      <p class="eyebrow" data-reveal>SCHOOL SHUTTLE SERVICE</p>
      <h2 id="shuttle-title" data-reveal>편리한 통학을 위한
       <br>
@@ -660,84 +685,84 @@
      </div>
     </section>
    </main>
-<!-- 학원별 교습비 및 기타경비 안내 섹션 (용인 기준) -->
-<section class="fee-section" aria-label="학원별 교습비 및 기타경비 안내">
-  <details class="fee-accordion">
-    <summary class="fee-header">
-      <div class="fee-title-wrap">
-        <span class="fee-badge">법정 의무 게시</span>
-        <h3 class="fee-title">학원별 교습비 및 기타경비 안내</h3>
-        <p class="fee-date">눌러서 교습비(수강료+차량비) 및 등록 안내 확인</p>
-      </div>
-      <span class="fee-arrow">▼</span>
-    </summary>
 
-    <div class="fee-body">
-      <div class="fee-summary-notice">교습비는 수강료+차량비 기준입니다.</div>
+   <!-- 학원별 교습비 및 기타경비 안내 섹션 (용인 기준) -->
+   <section class="fee-section" aria-label="학원별 교습비 및 기타경비 안내">
+     <details class="fee-accordion">
+       <summary class="fee-header">
+         <div class="fee-title-wrap">
+           <span class="fee-badge">법정 의무 게시</span>
+           <h3 class="fee-title">학원별 교습비 및 기타경비 안내</h3>
+           <p class="fee-date">눌러서 교습비(수강료+차량비) 및 등록 안내 확인</p>
+         </div>
+         <span class="fee-arrow">▼</span>
+       </summary>
 
-      <!-- (용인) -->
-      <div class="fee-region-box">
-        <div class="fee-region-title">(용인)</div>
-        <ul class="fee-list">
-          <li><span>140분 × 주2회 × 4.3주</span><strong>29만원 (수학)</strong></li>
-          <li><span>140분 × 주3회 × 4.3주</span><strong>38만원 (수학)</strong></li>
-          <li><span>130분 × 주3회 × 4.3주</span><strong>39만원 (수학)</strong></li>
-          <li><span>130분 × 주3회 × 4.3주</span><strong>42만원 (수학)</strong></li>
-          <li><span>240분 × 주2회 × 4.3주</span><strong>52만원 (수학)</strong></li>
-          <li><span>240분 × 주2회 × 4.3주</span><strong>46만원 (수학)</strong></li>
-          <li><span>210분 × 주1회 × 4.3주</span><strong>48만원 (수학)</strong></li>
-          <li><span>240분 × 주3회 × 4.3주</span><strong>72만원 (수학)</strong></li>
-          <li><span>240분 × 주4회 × 4.3주</span><strong>93만원 (수학)</strong></li>
-          <li><span>130분 × 주1회 × 4주</span><strong>14만원 (과학)</strong></li>
-          <li><span>210분 × 주1회 × 4주</span><strong>19만원 (과학)</strong></li>
-          <li><span>210분 × 주1회 × 4주</span><strong>20만원 (과학)</strong></li>
-        </ul>
-      </div>
+       <div class="fee-body">
+         <div class="fee-summary-notice">교습비는 수강료+차량비 기준입니다.</div>
 
-      <!-- 하단 필수 유의사항 -->
-      <ul class="fee-policy-list">
-        <li>학원일정(학원방학/간담회/워크숍), 공휴일 및 대체공휴일, 국경일은 수강료 차감되지 않습니다.</li>
-        <li>최초 학원등록시 월초변경 원칙으로 진행됩니다.</li>
-        <li>입학고사는 환불이 불가합니다.</li>
-        <li>학원법상 교재는 동시 결제 불가능합니다.</li>
-      </ul>
-    </div>
-  </details>
-</section><footer class="campus-footer">
- <!-- JEET 텍스트 로고 + 브랜드명 -->
-  <div class="footer-brand">
-    <span class="footer-text-logo">JEET</span>
-    <span>죽전캠퍼스 · 지트에듀케이션</span>
+         <div class="fee-region-box">
+           <div class="fee-region-title">(용인)</div>
+           <ul class="fee-list">
+             <li><span>140분 × 주2회 × 4.3주</span><strong>29만원 (수학)</strong></li>
+             <li><span>140분 × 주3회 × 4.3주</span><strong>38만원 (수학)</strong></li>
+             <li><span>130분 × 주3회 × 4.3주</span><strong>39만원 (수학)</strong></li>
+             <li><span>130분 × 주3회 × 4.3주</span><strong>42만원 (수학)</strong></li>
+             <li><span>240분 × 주2회 × 4.3주</span><strong>52만원 (수학)</strong></li>
+             <li><span>240분 × 주2회 × 4.3주</span><strong>46만원 (수학)</strong></li>
+             <li><span>210분 × 주1회 × 4.3주</span><strong>48만원 (수학)</strong></li>
+             <li><span>240분 × 주3회 × 4.3주</span><strong>72만원 (수학)</strong></li>
+             <li><span>240분 × 주4회 × 4.3주</span><strong>93만원 (수학)</strong></li>
+             <li><span>130분 × 주1회 × 4주</span><strong>14만원 (과학)</strong></li>
+             <li><span>210분 × 주1회 × 4주</span><strong>19만원 (과학)</strong></li>
+             <li><span>210분 × 주1회 × 4주</span><strong>20만원 (과학)</strong></li>
+           </ul>
+         </div>
+
+         <ul class="fee-policy-list">
+           <li>학원일정(학원방학/간담회/워크숍), 공휴일 및 대체공휴일, 국경일은 수강료 차감되지 않습니다.</li>
+           <li>최초 학원등록시 월초변경 원칙으로 진행됩니다.</li>
+           <li>입학고사는 환불이 불가합니다.</li>
+           <li>학원법상 교재는 동시 결제 불가능합니다.</li>
+         </ul>
+       </div>
+     </details>
+   </section>
+
+   <footer class="campus-footer">
+     <div class="footer-brand">
+       <span class="footer-text-logo">JEET</span>
+       <span>죽전캠퍼스 · 지트에듀케이션</span>
+     </div>
+
+     <!-- 1. 광고 집행 대표 사업자 (지트에듀케이션 죽전학원) -->
+     <div class="footer-main-biz">
+       <p class="biz-title">지트에듀케이션 죽전학원 <span class="biz-tag">광고 집행 사업자</span></p>
+       <p class="biz-line">
+         대표자: [임남철] &nbsp;|&nbsp; 사업자등록번호: [142-85-13427] &nbsp;|&nbsp; 학원설립·운영등록번호: 제[2875-4]호
+       </p>
+       <p class="biz-line">
+         교습과정: 보습(수학) &nbsp;|&nbsp; 주소: 경기도 용인시 기흥구 보정로 115, 우영프라자 701, 702호
+       </p>
+     </div>
+
+     <!-- 2. 캠퍼스 연계 학원 안내 (보정학원 · 클라비스학원) -->
+     <div class="footer-sub-biz">
+       <p class="biz-sub-item">
+         <strong>지트에듀케이션 보정학원</strong> &nbsp;|&nbsp; 학원설립·운영등록번호: 제[3215-8]호 &nbsp;|&nbsp; 교습과정: 보습(수학)<br>
+         주소: 경기도 용인시 기흥구 죽현로 29, 현대휴먼프라자 304호, 6층, 8층 전체
+       </p>
+       <p class="biz-sub-item">
+         <strong>지트에듀케이션클라비스학원</strong> &nbsp;|&nbsp; 학원설립·운영등록번호: 제[5321-2]호 &nbsp;|&nbsp; 교습과정: 보습(수학)<br>
+         주소: 경기도 용인시 기흥구 죽전로 33, 이데아프라자 401, 701, 702, 801, 802호
+       </p>
+     </div>
+
+     <p class="footer-copy">© JEET Education. All rights reserved.</p>
+   </footer>
   </div>
 
-  <!-- 1. 광고 집행 대표 사업자 (지트에듀케이션 죽전학원) -->
-  <div class="footer-main-biz">
-    <p class="biz-title">지트에듀케이션 죽전학원 <span class="biz-tag">광고 집행 사업자</span></p>
-    <p class="biz-line">
-      대표자: [임남철] &nbsp;|&nbsp; 사업자등록번호: [142-85-13427] &nbsp;|&nbsp; 학원설립·운영등록번호: 제[2875-4]호
-    </p>
-    <p class="biz-line">
-      교습과정: 보습(수학) &nbsp;|&nbsp; 주소: 경기도 용인시 기흥구 보정로 115, 우영프라자 701, 702호
-    </p>
-  </div>
-
-  <!-- 2. 캠퍼스 연계 학원 안내 (보정학원 · 클라비스학원) -->
-  <div class="footer-sub-biz">
-    <p class="biz-sub-item">
-      <strong>지트에듀케이션 보정학원</strong> &nbsp;|&nbsp; 학원설립·운영등록번호: 제[3215-8]호 &nbsp;|&nbsp; 교습과정: 보습(수학)<br>
-      주소: 경기도 용인시 기흥구 죽현로 29, 현대휴먼프라자 304호, 6층, 8층 전체
-    </p>
-    <p class="biz-sub-item">
-      <strong>지트에듀케이션클라비스학원</strong> &nbsp;|&nbsp; 학원설립·운영등록번호: 제[5321-2]호 &nbsp;|&nbsp; 교습과정: 보습(수학)<br>
-      주소: 경기도 용인시 기흥구 죽전로 33, 이데아프라자 401, 701, 702, 801, 802호
-    </p>
-  </div>
-
-  <p class="footer-copy">© JEET Education. All rights reserved.</p>
-</footer>
-  </div>
-
-<!-- 겨울방학 무료 특강 3장 연속 보기 팝업 -->
+  <!-- 겨울방학 무료 특강 3장 연속 보기 팝업 -->
   <div id="camp-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="camp-modal-title">
    <div class="modal-box">
     <div class="modal-head">
@@ -748,13 +773,14 @@
      <img src="camp1.png" alt="겨울방학 무료 특강 안내 1">
      <img src="camp2.png" alt="겨울방학 무료 특강 안내 2">
      <img src="camp3.png" alt="겨울방학 무료 특강 안내 3">
-</div>
+    </div>
     <div class="modal-foot">
      <button type="button" class="modal-close" id="close-camp-modal-bottom">닫기 ✕</button>
     </div>
    </div>
   </div>
-<!-- 실제 AI 분석 리포트 4장 연속 보기 팝업 -->
+
+  <!-- 실제 AI 분석 리포트 연속 보기 팝업 -->
   <div id="report-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="report-modal-title">
    <div class="modal-box">
     <div class="modal-head">
@@ -766,7 +792,7 @@
      <img src="report2.png?=v2" alt="실제 AI 분석 리포트 예시 2">
      <img src="report3.png?=v2" alt="실제 AI 분석 리포트 예시 3">
      <img src="report4.png?=v2" alt="실제 AI 분석 리포트 예시 4">
-<img src="report5.png?=v2" alt="실제 AI 분석 리포트 예시 5">
+     <img src="report5.png?=v2" alt="실제 AI 분석 리포트 예시 5">
      <img src="report6.png?=v2" alt="실제 AI 분석 리포트 예시 6">
     </div>
     <div class="modal-foot">
@@ -776,34 +802,6 @@
   </div>
 
   <script>
-    const reportModal = document.getElementById('report-modal');
-    const openReportBtn = document.getElementById('open-report-modal');
-    const closeReportBtn = document.getElementById('close-report-modal');
-    const closeReportBtnBottom = document.getElementById('close-report-modal-bottom');
-
-    if (openReportBtn && reportModal) {
-      openReportBtn.addEventListener('click', () => {
-        reportModal.classList.add('open');
-        document.body.style.overflow = 'hidden';
-      });
-      [closeReportBtn, closeReportBtnBottom].forEach(btn => {
-        if (btn) {
-          btn.addEventListener('click', () => {
-            reportModal.classList.remove('open');
-            document.body.style.overflow = '';
-          });
-        }
-      });
-      reportModal.addEventListener('click', (e) => {
-        if (e.target === reportModal) {
-          reportModal.classList.remove('open');
-          document.body.style.overflow = '';
-        }
-      });
-    }
-  </script>
-
-<script>
     function setupTapCloseModal(modalId, openBtnId, closeBtnIds) {
       const modal = document.getElementById(modalId);
       const openBtn = document.getElementById(openBtnId);
@@ -815,7 +813,7 @@
       };
 
       openBtn.addEventListener('click', () => {
-        modal.scrollTop = 0; // 열 때마다 맨 첫 장부터 시작
+        modal.scrollTop = 0;
         modal.classList.add('open');
         document.body.style.overflow = 'hidden';
       });
@@ -825,7 +823,6 @@
         if (btn) btn.addEventListener('click', closeModal);
       });
 
-      // 스크롤(드래그)이 아닌 단순 터치(클릭)일 때만 팝업 닫기
       let startX = 0, startY = 0;
       modal.addEventListener('pointerdown', (e) => {
         startX = e.clientX;
@@ -833,21 +830,17 @@
       });
       modal.addEventListener('pointerup', (e) => {
         const moved = Math.hypot(e.clientX - startX, e.clientY - startY);
-        if (moved < 10) closeModal(); // 10px 미만 움직임(단순 탭)이면 즉시 닫힘
+        if (moved < 10) closeModal();
       });
     }
 
-    // 겨울방학 무료 특강 팝업 연결
     setupTapCloseModal('camp-modal', 'open-camp-modal', ['close-camp-modal', 'close-camp-modal-bottom']);
-
-    // AI 분석 리포트 팝업 연결 (추가하셨다면 함께 작동)
     setupTapCloseModal('report-modal', 'open-report-modal', ['close-report-modal', 'close-report-modal-bottom']);
   </script>
 
   <script>
     if (window.lucide) lucide.createIcons();
 
-    // 스크롤 등장 모션: 같은 부모 안의 요소는 차례대로(0.09초 간격) 나타남
     (function () {
       var items = document.querySelectorAll('[data-reveal]');
       var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -886,7 +879,6 @@
       });
     })();
 
-    // 상단바 그림자 + 스크롤 진행 막대
     (function () {
       var bar = document.getElementById('topbar');
       var prog = document.getElementById('progress');
@@ -899,7 +891,8 @@
       onScroll();
     })();
   </script>
-<script>
+
+  <script>
     (function () {
       function hideNetlifyBadge() {
         document.querySelectorAll('a, iframe, div, aside, span').forEach(function (el) {
@@ -955,10 +948,8 @@
         }).catch(function () {});
       }
 
-      // 랜딩페이지 방문 기록
       sendTracking('page_view', '');
 
-      // 관별 네이버 플레이스 예약 버튼 클릭 기록
       document.querySelectorAll('[data-track-campus]').forEach(function (link) {
         link.addEventListener('click', function () {
           sendTracking('place_click', link.getAttribute('data-track-campus'));
@@ -966,6 +957,5 @@
       });
     })();
   </script>
-
-  </body>
+ </body>
 </html>
