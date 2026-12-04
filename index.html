@@ -654,14 +654,14 @@
       바로가기</h2>
      <p class="place-intro" data-reveal>자녀의 학년에 맞는 관을 선택하고, 입학고사 예약 및 상담을 진행해 보세요.</p>
 
-     <div class="place-list">
+<div class="place-list">
       <!-- 1. 초등관 링크 -->
       <div class="place-card" data-reveal>
        <div class="place-info">
         <span class="place-badge"><span class="naver-n">N</span> 초등부</span>
         <div class="place-title-row">
          <a class="place-name-link" href="https://naver.me/FORUqhAJ" data-track-campus="초등 악어수학" target="_blank" rel="noopener noreferrer">악어수학</a>
-         <a class="place-tel" href="tel:031-897-8003">031-897-8003</a>
+         <a class="place-tel" href="tel:031-897-8003" data-track-event="call_click" data-track-campus="초등 악어수학">031-897-8003</a>
         </div>
         <span class="place-desc">초등 기초·심화·사고력 수학 안내</span>
        </div>
@@ -674,7 +674,7 @@
         <span class="place-badge"><span class="naver-n">N</span> 중등부</span>
         <div class="place-title-row">
          <a class="place-name-link" href="https://naver.me/5c8YxAxf" data-track-campus="중등자사센터" target="_blank" rel="noopener noreferrer">중등자사센터</a>
-         <a class="place-tel" href="tel:031-263-8003">031-263-8003</a>
+         <a class="place-tel" href="tel:중등전화번호" data-track-event="call_click" data-track-campus="중등자사센터">중등전화번호</a>
         </div>
         <span class="place-desc">중등 내신 대비 및 수준별 학습 관리</span>
        </div>
@@ -687,7 +687,7 @@
         <span class="place-badge"><span class="naver-n">N</span> 고등부</span>
         <div class="place-title-row">
          <a class="place-name-link" href="https://naver.me/FWTpRP9M" data-track-campus="고등관" target="_blank" rel="noopener noreferrer">지트 고등관</a>
-         <a class="place-tel" href="tel:031-265-8003">031-265-8003</a>
+         <a class="place-tel" href="tel:고등전화번호" data-track-event="call_click" data-track-campus="고등관">고등전화번호</a>
         </div>
         <span class="place-desc">학교별 내신 전략 및 수능 수학 관리</span>
        </div>
@@ -963,7 +963,8 @@
 
       document.querySelectorAll('[data-track-campus]').forEach(function (link) {
         link.addEventListener('click', function () {
-          sendTracking('place_click', link.getAttribute('data-track-campus'));
+          var eventType = link.getAttribute('data-track-event') || 'place_click';
+          sendTracking(eventType, link.getAttribute('data-track-campus'));
         });
       });
     })();
