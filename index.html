@@ -130,15 +130,17 @@
     .place-section{background:#fff;border-top:1px solid var(--line);padding-bottom:80px}
     .place-intro{font-size:14px;color:var(--muted);line-height:1.75;margin-bottom:26px}
     .place-list{display:flex;flex-direction:column;gap:12px}
-    .place-card{display:flex;align-items:center;justify-content:space-between;padding:20px 18px;border:1px solid #dce2e8;border-radius:10px;background:#fff;text-decoration:none;color:var(--navy);transition:border-color .2s,box-shadow .2s,transform .15s}
+    .place-card{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:19px 17px;border:1px solid #dce2e8;border-radius:10px;background:#fff;color:var(--navy);transition:border-color .2s,box-shadow .2s,transform .15s}
     .place-card:hover{border-color:var(--naver);box-shadow:0 6px 20px #03c75a18}
-    .place-card:active{transform:scale(.99)}
-    .place-info{display:flex;flex-direction:column;gap:4px}
+    .place-info{display:flex;flex-direction:column;gap:4px;min-width:0}
     .place-badge{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:800;color:#029e47}
     .naver-n{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:3px;background:var(--naver);color:#fff;font-family:Arial,sans-serif;font-size:10px;font-weight:900}
-    .place-name{font-size:17px;font-weight:800;color:var(--navy);letter-spacing:-.4px}
+    .place-title-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px}
+    .place-name-link{font-size:17px;font-weight:800;color:var(--navy);letter-spacing:-.4px;text-decoration:none}
+    .place-tel{font-size:13.5px;font-weight:800;color:var(--red);letter-spacing:-.3px;text-decoration:none;white-space:nowrap}
+    .place-tel:hover,.place-tel:active{color:var(--red-dark);text-decoration:underline}
     .place-desc{font-size:12px;color:var(--muted)}
-    .place-arrow{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:800;color:#fff;background:var(--naver);padding:9px 13px;border-radius:6px;white-space:nowrap}
+    .place-arrow{flex-shrink:0;display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:800;color:#fff;background:var(--naver);padding:9px 13px;border-radius:6px;text-decoration:none;white-space:nowrap}
     .place-arrow svg{width:14px;height:14px}
 
     footer{padding:28px 26px 38px;background:var(--navy);color:#aebbc9;font-size:11px;line-height:1.7}
@@ -654,34 +656,43 @@
 
      <div class="place-list">
       <!-- 1. 초등관 링크 -->
-      <a class="place-card" href="https://naver.me/FORUqhAJ" data-track-campus="초등 악어수학" target="_blank" rel="noopener noreferrer" data-reveal>
+      <div class="place-card" data-reveal>
        <div class="place-info">
         <span class="place-badge"><span class="naver-n">N</span> 초등부</span>
-        <span class="place-name">악어수학</span>
+        <div class="place-title-row">
+         <a class="place-name-link" href="https://naver.me/FORUqhAJ" data-track-campus="초등 악어수학" target="_blank" rel="noopener noreferrer">악어수학</a>
+         <a class="place-tel" href="tel:031-897-8003">031-897-8003</a>
+        </div>
         <span class="place-desc">초등 기초·심화·사고력 수학 안내</span>
        </div>
-       <span class="place-arrow">예약하기 <i data-lucide="external-link"></i></span>
-      </a>
+       <a class="place-arrow" href="https://naver.me/FORUqhAJ" data-track-campus="초등 악어수학" target="_blank" rel="noopener noreferrer">예약하기 <i data-lucide="external-link"></i></a>
+      </div>
 
       <!-- 2. 중등관 링크 -->
-      <a class="place-card" href="https://naver.me/5c8YxAxf" data-track-campus="중등자사센터" target="_blank" rel="noopener noreferrer" data-reveal>
+      <div class="place-card" data-reveal>
        <div class="place-info">
         <span class="place-badge"><span class="naver-n">N</span> 중등부</span>
-        <span class="place-name">중등자사센터</span>
+        <div class="place-title-row">
+         <a class="place-name-link" href="https://naver.me/5c8YxAxf" data-track-campus="중등자사센터" target="_blank" rel="noopener noreferrer">중등자사센터</a>
+         <a class="place-tel" href="tel:031-263-8003">031-263-8003</a>
+        </div>
         <span class="place-desc">중등 내신 대비 및 수준별 학습 관리</span>
        </div>
-       <span class="place-arrow">예약하기 <i data-lucide="external-link"></i></span>
-      </a>
+       <a class="place-arrow" href="https://naver.me/5c8YxAxf" data-track-campus="중등자사센터" target="_blank" rel="noopener noreferrer">예약하기 <i data-lucide="external-link"></i></a>
+      </div>
 
       <!-- 3. 고등관 링크 -->
-      <a class="place-card" href="https://naver.me/FWTpRP9M" data-track-campus="고등관" target="_blank" rel="noopener noreferrer" data-reveal>
+      <div class="place-card" data-reveal>
        <div class="place-info">
         <span class="place-badge"><span class="naver-n">N</span> 고등부</span>
-        <span class="place-name">지트 고등관</span>
+        <div class="place-title-row">
+         <a class="place-name-link" href="https://naver.me/FWTpRP9M" data-track-campus="고등관" target="_blank" rel="noopener noreferrer">지트 고등관</a>
+         <a class="place-tel" href="tel:031-265-8003">031-265-8003</a>
+        </div>
         <span class="place-desc">학교별 내신 전략 및 수능 수학 관리</span>
        </div>
-       <span class="place-arrow">예약하기 <i data-lucide="external-link"></i></span>
-      </a>
+       <a class="place-arrow" href="https://naver.me/FWTpRP9M" data-track-campus="고등관" target="_blank" rel="noopener noreferrer">예약하기 <i data-lucide="external-link"></i></a>
+      </div>
      </div>
     </section>
    </main>
