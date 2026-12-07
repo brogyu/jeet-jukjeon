@@ -195,12 +195,12 @@
     .shuttle-card{grid-column:1 / -1;background:#fff;border:1px solid #e5e9ed;border-radius:6px;padding:14px 12px;font-size:13.5px;font-weight:800;color:var(--navy);text-align:center;white-space:nowrap}
     .shuttle-note{font-size:12px;color:#8b98a5;line-height:1.6;margin:26px 0 0}
 
-    /* 중등자사센터 모집 홍보 박스 */
+/* 모집 홍보 박스 (중등 네이비 기본 + 초등 레드 전용) */
     .recruit-banner {
       margin: 14px 0 16px;
       padding: 14px 16px;
-      background: #f4f7fb;
-      border: 1px solid #d5e2f2;
+      background: #f1f5fa;
+      border: 1px solid #d5e0ec;
       border-radius: 12px;
       text-align: left;
     }
@@ -209,45 +209,109 @@
       padding: 3px 9px;
       margin-bottom: 7px;
       font-size: 11px;
-      font-weight: 700;
-      color: #1d4ed8;
-      background: #dbeafe;
+      font-weight: 800;
+      color: #24527d;
+      background: #e2ebf5;
       border-radius: 6px;
     }
     .recruit-title {
-      margin: 0 0 8px;
+      margin: 0 0 9px;
       font-size: 16px;
       font-weight: 800;
-      color: #0f172a;
+      color: var(--navy);
       line-height: 1.35;
     }
     .recruit-sub {
       font-size: 13px;
       font-weight: 600;
-      color: #475569;
+      color: #566274;
     }
     .recruit-info {
       display: flex;
       align-items: center;
-      gap: 8px;
-      padding-top: 8px;
-      border-top: 1px solid #e2e8f0;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid #dce5ef;
       font-size: 13.5px;
     }
+    .recruit-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .recruit-meta-row {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
     .recruit-label {
-      padding: 2px 7px;
+      padding: 2px 8px;
       font-size: 12px;
-      font-weight: 700;
-      color: #b45309;
-      background: #fef3c7;
+      font-weight: 800;
+      color: #24527d;
+      background: #e2ebf5;
       border-radius: 5px;
+    }
+    .recruit-label--open {
+      color: var(--navy);
+      background: #d6e2ef;
     }
     .recruit-date {
       font-weight: 800;
-      color: #1e293b;
+      color: var(--ink);
       letter-spacing: -0.2px;
     }
+    .recruit-go-btn {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 8px 12px;
+      border-radius: 6px;
+      background: #24527d;
+      color: #fff;
+      font-size: 12.5px;
+      font-weight: 800;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background .2s, transform .15s;
+    }
+    .recruit-go-btn:hover {
+      background: var(--navy);
+    }
+    .recruit-go-btn:active {
+      transform: scale(.97);
+    }
+    .recruit-go-btn svg {
+      width: 14px;
+      height: 14px;
+    }
 
+    /* 초등 악어수학 전용 레드 톤 */
+    .recruit-banner--elem {
+      background: #fff8f8;
+      border-color: #f2d5d7;
+    }
+    .recruit-banner--elem .recruit-badge {
+      color: var(--red);
+      background: #fde8ea;
+    }
+    .recruit-banner--elem .recruit-info {
+      border-top-color: #f2dfe1;
+    }
+    .recruit-banner--elem .recruit-label {
+      color: var(--red);
+      background: #fde8ea;
+    }
+    .recruit-banner--elem .recruit-go-btn {
+      background: var(--red);
+    }
+    .recruit-banner--elem .recruit-go-btn:hover {
+      background: var(--red-dark);
+    }
+   
     /* 하단 푸터 사업자 및 학원법 필수 표기 */
     .campus-footer {
       margin-top: 28px;
@@ -539,6 +603,19 @@
       <img id="elementary-photo" class="photo" src="jeet1.jpg" alt="악어 수학 학습 모습" width="1040" height="694">
       <!-- 수정 5: 초등부 사진 아래 AI 활용물 표기 -->
       <figcaption class="ai-credit">* 본 이미지는 AI를 활용하여 제작되었습니다.</figcaption>
+      <div class="recruit-banner recruit-banner--elem">
+       <div class="recruit-badge">신규 모집 안내</div>
+       <p class="recruit-title">초등 악어수학 신규 모집중</p>
+       <div class="recruit-info">
+        <div class="recruit-meta">
+         <div class="recruit-meta-row">
+          <span class="recruit-label">2차 개강일</span>
+          <span class="recruit-date">1/5(화), 1/6(수)</span>
+         </div>
+        </div>
+        <a href="#place-links" class="recruit-go-btn">예약하기 <i data-lucide="arrow-down"></i></a>
+       </div>
+      </div>
      </figure>
      <a class="campus-web-btn" href="https://jeet.kr/speciality/crocodile" target="_blank" rel="noopener noreferrer" data-reveal>
       <span>악어수학 더 살펴보기</span>
@@ -567,12 +644,21 @@
      </div>
      <figure data-reveal="photo">
       <img id="middle-photo" class="photo" src="jeet2.jpg" alt="중등 수학 수업 모습" width="1040" height="693">
-      <div class="recruit-banner">
+     <div class="recruit-banner">
        <div class="recruit-badge">신규 모집 안내</div>
-       <p class="recruit-title"> 중2 · 중3 신규 모집 <span class="recruit-sub">(현 중1 · 중2 대상)</span></p>
+       <p class="recruit-title">중2 · 중3 신규 모집 <span class="recruit-sub">(현 중1 · 중2 대상)</span></p>
        <div class="recruit-info">
-        <span class="recruit-label">모집기간</span>
-        <span class="recruit-date">12/5(토) ~ 12/19(토)</span>
+        <div class="recruit-meta">
+         <div class="recruit-meta-row">
+          <span class="recruit-label">모집기간</span>
+          <span class="recruit-date">12/5(토) ~ 12/19(토)</span>
+         </div>
+         <div class="recruit-meta-row">
+          <span class="recruit-label recruit-label--open">개강일</span>
+          <span class="recruit-date">12/21(월)</span>
+         </div>
+        </div>
+        <a href="#place-links" class="recruit-go-btn">예약하기 <i data-lucide="arrow-down"></i></a>
        </div>
       </div>
      </figure>
@@ -641,7 +727,7 @@
      <p class="body-copy" style="margin-bottom:0" data-reveal>학생들의 편리한 통학을 위해 셔틀버스를 운행합니다.</p>
      <p class="shuttle-area-title" data-reveal><i data-lucide="bus"></i> 주요 운행 지역</p>
      <div class="shuttle-grid" data-reveal>
-      <div class="shuttle-card">죽전 보정 구성 마북 동백 신동백 오리</div>
+      <div class="shuttle-card">죽전 보정 구성 마북 기흥역 동백 신동백 오리</div>
      </div>
      <p class="shuttle-note" data-reveal>※ 세부 운행 노선 및 승하차 장소는 상담을 통해 확인해 주세요.</p>
     </section>
@@ -674,7 +760,7 @@
         <span class="place-badge"><span class="naver-n">N</span> 중등부</span>
         <div class="place-title-row">
          <a class="place-name-link" href="https://naver.me/5c8YxAxf" data-track-campus="중등자사센터" target="_blank" rel="noopener noreferrer">중등자사센터</a>
-         <a class="place-tel" href="tel:중등전화번호" data-track-event="call_click" data-track-campus="중등자사센터">중등전화번호</a>
+         <a class="place-tel" href="tel:031-263-8003" data-track-event="call_click" data-track-campus="중등자사센터">031-263-8003</a>
         </div>
         <span class="place-desc">중등 내신 대비 및 수준별 학습 관리</span>
        </div>
@@ -687,7 +773,7 @@
         <span class="place-badge"><span class="naver-n">N</span> 고등부</span>
         <div class="place-title-row">
          <a class="place-name-link" href="https://naver.me/FWTpRP9M" data-track-campus="고등관" target="_blank" rel="noopener noreferrer">지트 고등관</a>
-         <a class="place-tel" href="tel:고등전화번호" data-track-event="call_click" data-track-campus="고등관">고등전화번호</a>
+         <a class="place-tel" href="tel:031-265-8003" data-track-event="call_click" data-track-campus="고등관">031-265-8003</a>
         </div>
         <span class="place-desc">학교별 내신 전략 및 수능 수학 관리</span>
        </div>
